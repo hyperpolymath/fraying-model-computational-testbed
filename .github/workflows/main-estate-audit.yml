@@ -4,6 +4,7 @@
 name: Central Estate CI/CD Audit
 
 on:
+  workflow_dispatch:
   push:
     branches: [ "main" ]
   pull_request:
