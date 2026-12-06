@@ -23,8 +23,8 @@
 # Rust: transmute (unless FFI with // SAFETY: comment)
 
 # BANNED LANGUAGES
-# TypeScript -> use ReScript
-# Node.js / npm -> use Bun (tier 1); Deno is a permitted fallback
+# TypeScript -> use AffineScript
+# Node.js / npm / bun -> use Deno
 # Go -> use Rust
 # Python -> use Julia or Rust
 
